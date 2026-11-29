@@ -1,0 +1,8 @@
+[
+  {"name": "입문", "chords": ["C", "G", "D", "E", "Am", "Em"], "preset": true},
+  {"name": "기본 오픈 코드", "chords": ["C", "D", "E", "G", "A", "Am", "Em", "Dm"], "preset": true},
+  {"name": "팝 진행", "chords": ["C", "G", "Am", "F", "Dm", "Em"], "preset": true},
+  {"name": "바레 코드", "chords": ["F", "Bm", "B", "F#m", "Cm", "Gm"], "preset": true},
+  {"name": "블루스", "chords": ["A7", "D7", "E7", "G7", "C7", "B7"], "preset": true},
+  {"name": "재즈풍", "chords": ["Cmaj7", "Dm7", "G7", "Am7", "Fmaj7", "Em7"], "preset": true}
+]
